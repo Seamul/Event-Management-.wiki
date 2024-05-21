@@ -60,6 +60,6 @@ The objective of this project is to develop an advanced FastAPI application that
 
 ### **Demo Walkthrough**
 
-Let's move on to the live demonstration, where I will:
+Let's move on to the live demonstration:
 
 
